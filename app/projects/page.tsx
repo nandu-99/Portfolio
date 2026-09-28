@@ -12,8 +12,10 @@ const projects = [
   {
     title: "Telangana Champions League",
     description:
-      "Live T20 tournament platform on AWS with Razorpay + Resend - Rs. 16L+ collected, 45K+ users.",
-    github: "",
+      // Previous: "Live T20 tournament platform on AWS with Razorpay + Resend - Rs. 16L+ collected, 45K+ users."
+      "Cricket tournament platform deployed on AWS; ~50K unique visitors, 12K+ player logins and Rs. 16L+ collected through registrations.",
+    // github: "",
+    github: "https://github.com/nandu-99/telangana-champions-league",
     livelink: "https://www.tclt20.co.in/",
     image: "/tcl.png",
   },
@@ -29,8 +31,10 @@ const projects = [
   {
     title: "PrepLoom",
     description:
-      "One-stop prep platform - roadmaps, project ideas, resume tips, and interview resources for students.",
-    github: "",
+      // Previous: "One-stop prep platform - roadmaps, project ideas, resume tips, and interview resources for students."
+      "Interview preparation across 7 subjects with ranked search, question practice and 5 interactive algorithm visualizations.",
+    // github: "",
+    github: "https://github.com/nandu-99/PrepLoom",
     livelink: "https://preploom.vercel.app/",
     image: "/preploom.png",
   },

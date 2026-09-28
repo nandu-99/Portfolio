@@ -42,9 +42,13 @@ export default function AboutSection() {
           <BentoCard>
             <Label>Intro</Label>
             <p className="text-neutral-300 text-base leading-relaxed">
+              {/* Previous introduction: Final-year B.Tech student at Newton School of Technology,
+                  Rishihood University. I have worked across frontend, backend, growth, and AI reliability -
+                  always in startup environments where ownership means everything. Give me a blank canvas
+                  and I will ship something real. */}
               Final-year B.Tech student at Newton School of Technology, Rishihood University.
-              I have worked across frontend, backend, growth, and AI reliability - always in startup
-              environments where ownership means everything. Give me a blank canvas and I will ship something real.
+              I have built storefront and order systems, debugged user applications, and deployed a
+              cricket tournament platform used by thousands of players.
             </p>
           </BentoCard>
         </FadeInItem>

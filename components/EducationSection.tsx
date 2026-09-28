@@ -9,7 +9,8 @@ const education = [
     degree: "Bachelor of Technology",
     field: "Computer Science and AI",
     institution: "Newton School of Technology, Rishihood University",
-    score: "9.58 / 10.0",
+    // score: "9.58 / 10.0",
+    score: "9.66 / 10.0",
   },
   {
     period: "2020 - 2022",
@@ -19,7 +20,8 @@ const education = [
     score: "89.3%",
   },
   {
-    period: "2020",
+    // period: "2020",
+    period: "2019 - 2020",
     degree: "Matriculation",
     field: "Class X",
     institution: "Word and Deed High School",

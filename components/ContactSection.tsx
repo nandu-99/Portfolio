@@ -26,7 +26,9 @@ const links = [
   },
   {
     label: "Resume",
-    href: "https://drive.google.com/file/d/1kgM60vdMixCHL1eMVNJirVZrGZQq6t_e/view?usp=sharing",
+    // href: "https://drive.google.com/file/d/1kgM60vdMixCHL1eMVNJirVZrGZQq6t_e/view?usp=sharing",
+    // href: "/Vivekananda_Pottabathini_Resume.pdf",
+    href: "https://drive.google.com/file/d/1PnIJdxK1etXp4vm228exAAxfiSoK3C1z/view?usp=sharing",
     icon: IconFileText,
   },
 ];

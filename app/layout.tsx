@@ -17,7 +17,8 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Pottabathini Vivekananda",
   description:
-    "Final-year CS student and full-stack developer. Built platforms handling 45K+ users and Rs. 16L+ in transactions. Open For Work",
+    // Previous: "Final-year CS student and full-stack developer. Built platforms handling 45K+ users and Rs. 16L+ in transactions. Open For Work"
+    "Final-year CS student and software developer. Built a cricket tournament platform with ~50K unique visitors, 12K+ player logins and Rs. 16L+ collected through registrations.",
   keywords: [
     "Pottabathini Vivekananda",
     "Vivekananda",
@@ -35,14 +36,16 @@ export const metadata: Metadata = {
     type: "website",
     title: "Pottabathini Vivekananda",
     description:
-      "Final-year CS student and full-stack developer. Built platforms handling 45K+ users and Rs. 16L+ in transactions. Open For Work",
+      // Previous: "Final-year CS student and full-stack developer. Built platforms handling 45K+ users and Rs. 16L+ in transactions. Open For Work"
+      "Final-year CS student and software developer. Built a cricket tournament platform with ~50K unique visitors, 12K+ player logins and Rs. 16L+ collected through registrations.",
     siteName: "Pottabathini Vivekananda",
   },
   twitter: {
     card: "summary_large_image",
     title: "Pottabathini Vivekananda",
     description:
-      "Final-year CS student and full-stack developer. Built platforms handling 45K+ users and Rs. 16L+ in transactions. Open For Work",
+      // Previous: "Final-year CS student and full-stack developer. Built platforms handling 45K+ users and Rs. 16L+ in transactions. Open For Work"
+      "Final-year CS student and software developer. Built a cricket tournament platform with ~50K unique visitors, 12K+ player logins and Rs. 16L+ collected through registrations.",
   },
   robots: {
     index: true,
