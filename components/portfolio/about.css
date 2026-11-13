@@ -1,0 +1,44 @@
+.dock3-experience-shell { background: #e3eae3; color: #202c32; font-family: var(--portfolio-sans), Arial, sans-serif; color-scheme: light; }
+.dock3-experience-shell [hidden] { display: none !important; }
+.dock3-experience-shell *, .dock3-experience-shell *::before, .dock3-experience-shell *::after { box-sizing: border-box; }
+.dock3-screen-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dock3-curtain { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: #344a41; color: #e8eee3; transform: translateY(100%); pointer-events: none; will-change: transform; }
+.dock3-curtain[data-active="true"] { pointer-events: auto; }
+.dock3-curtain > span { font-family: var(--portfolio-display), Impact, sans-serif; font-size: clamp(48px, 7vw, 105px); font-weight: 800; letter-spacing: -.025em; }
+.dock3-curtain > span > span { color: #e9c966; }
+.dock3-about-screen { min-height: 100svh; background: #e3eae3; }
+.dock3-about-container { width: min(1100px, calc(100% - 112px)); margin-inline: auto; }
+.dock3-about-screen a { text-decoration: none; color: inherit; }
+.dock3-about-screen a:focus-visible, .dock3-hero-about-label:focus-visible { outline: 2px solid #397368; outline-offset: 7px; border-radius: 2px; }
+.dock3-about-screen :is(h1, h2, p, figure) { margin: 0; }
+.dock3-about-heading-block { padding-block: 35px 45px; }
+.dock3-about-eyebrow { font-size: 12px; color: #4e5e61; font-weight: 500; margin-bottom: 17px !important; }
+.dock3-about-heading-block h1 { font-size: clamp(40px, 5.3vw, 72px); line-height: 1.1; letter-spacing: -.055em; font-weight: 600; }
+.dock3-about-heading-block h1:focus { outline: none; }
+.dock3-about-heading-block h1 > span { color: #397368; }
+.dock3-about-introduction { display: grid; grid-template-columns: .75fr 1.2fr; grid-template-areas: "photo copy"; gap: clamp(40px, 7.5vw, 105px); align-items: center; padding-bottom: 75px; }
+.dock3-about-photo { grid-area: photo; max-width: 365px; }
+.dock3-about-photo-image { position: relative; aspect-ratio: .87; background: #cddbcc; overflow: hidden; border-radius: 120px 120px 7px 7px; }
+.dock3-about-photo-image img { object-fit: contain; object-position: center bottom; }
+.dock3-about-photo figcaption { font-size: 11px; color: #4e5e61; margin-top: 15px; }
+.dock3-about-intro-copy { grid-area: copy; }
+.dock3-about-intro-copy h2 { font-size: clamp(27px, 2.9vw, 37px); line-height: 1.15; letter-spacing: -.045em; font-weight: 600; margin-bottom: 23px; }
+.dock3-about-intro-copy p { color: #4e5e61; font-size: 15px; line-height: 1.85; max-width: 57ch; }
+.dock3-about-intro-copy p + p { margin-top: 18px; }
+.dock3-about-intro-copy .dock3-about-lead { color: #202c32; font-size: 18px; line-height: 1.7; }
+.dock3-about-intro-copy .dock3-about-personal-note { font: 29px/1.25 var(--portfolio-hand), cursive; color: #397368; margin-top: 27px; }
+@media (max-width: 1000px) { .dock3-about-container { width: calc(100% - 70px); } .dock3-about-introduction { gap: 40px; } }
+@media (max-width: 767px) {
+  .dock3-about-container { width: calc(100% - 40px); }
+  .dock3-about-heading-block { padding-block: 25px 30px; }
+  .dock3-about-heading-block h1 { font-size: clamp(36px, 8.5vw, 56px); }
+  .dock3-about-eyebrow { font-size: 11px; margin-bottom: 13px !important; }
+  .dock3-about-introduction { grid-template-columns: 1fr; grid-template-areas: "photo" "copy"; gap: 30px; padding-bottom: calc(45px + env(safe-area-inset-bottom, 0px)); }
+  .dock3-about-photo { width: 85%; max-width: 330px; justify-self: center; }
+  .dock3-about-photo-image { aspect-ratio: 1; border-radius: 95px 95px 6px 6px; }
+  .dock3-about-intro-copy h2 { font-size: 28px; margin-bottom: 19px; }
+  .dock3-about-intro-copy .dock3-about-lead { font-size: 17px; }
+  .dock3-about-intro-copy p { font-size: 14px; }
+  .dock3-about-intro-copy .dock3-about-personal-note { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .dock3-about-screen *, .dock3-curtain { animation: none !important; transition: none !important; } }

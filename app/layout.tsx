@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { SmoothCursor } from "@/components/ui/smooth-cursor";
-import SmoothScroll from "@/components/ui/SmoothScroll";
+import PortfolioLayout from "@/components/portfolio/layout";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -61,12 +60,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${geistMono.variable} h-full antialiased dark`}
+      className={`${inter.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <SmoothScroll />
-        <SmoothCursor />
-        {children}
+        <PortfolioLayout>{children}</PortfolioLayout>
       </body>
     </html>
   );

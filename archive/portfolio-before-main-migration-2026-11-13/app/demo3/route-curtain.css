@@ -1,0 +1,5 @@
+.dock3-route-curtain { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: #344a41; color: #e8eee3; transform: translateY(100%); pointer-events: none; will-change: transform; }
+.dock3-route-curtain[data-active="true"] { pointer-events: auto; }
+.dock3-route-curtain > span { font-family: var(--route-display), Impact, sans-serif; font-size: clamp(48px, 7vw, 105px); font-weight: 800; letter-spacing: -.025em; }
+.dock3-route-curtain > span > span { color: #e9c966; }
+.dock3-route-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

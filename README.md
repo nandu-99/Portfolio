@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vivekananda’s portfolio
 
-## Getting Started
+Run `npm run dev` for local development and `npm run build` for a production build.
 
-First, run the development server:
+## Public routes
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- `/`: intro, About, Projects, Work & Skills, Education & Awards, and Contact, with the floating dock and Spinny.
+- `/projects`: all 21 projects, connected through the shared curtain transition.
+- `/contact`: redirects to `/#contact`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The active implementation is in `components/portfolio/`; `app/` contains the public route entries and shared root layout. Internal section navigation uses URL fragments and supports browser history.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Preserved versions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The previous portfolio pages and all earlier presentation routes remain in `archive/portfolio-before-main-migration-2026-11-13/`, outside public routing. Original shared components and public assets remain available. The archive includes a pre-migration SHA-256 manifest and configuration copies. Earlier presentation URLs redirect to the main portfolio.
 
-## Learn More
+See `components/portfolio/README.md` for implementation details and attribution.
 
-To learn more about Next.js, take a look at the following resources:
+## Release hygiene
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `.gitignore` excludes dependencies, generated output, OS metadata, local environment files, and private-key files. Already tracked files still need review before a later commit.
+- `.vercelignore` keeps archives, OS metadata, build caches, local planning files, and the unrelated data-quality YAML out of Vercel uploads. Next.js server traces exclude the same non-runtime files.
+- Archives remain local and can be versioned; they are excluded from TypeScript, ESLint, and deployment uploads. Original public assets are preserved.
+- For another hosting provider, apply equivalent source-upload exclusions; do not upload the whole workspace as the public directory.
+- Local credential scanning found no likely secrets in readable source or public files. This does not audit Git history or hosting-provider environment settings.

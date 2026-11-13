@@ -1,0 +1,23 @@
+# Preserved locally; not part of the deployed application.
+archive/
+.git/
+.next/
+node_modules/
+out/
+coverage/
+**/.DS_Store
+**/Thumbs.db
+**/*.tsbuildinfo
+**/*.log
+**/*.tmp
+.env*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/id_rsa
+**/id_ed25519
+dq-customer-orders.yaml
+PORTFOLIO_REDESIGN_PLAN.md
+AGENTS.md
+CLAUDE.md

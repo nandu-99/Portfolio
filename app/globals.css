@@ -49,8 +49,8 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: #e3eae3;
+  --foreground: #202c32;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -127,7 +127,9 @@
   }
   html {
     @apply font-sans;
-    scroll-behavior: auto !important; /* let Lenis control scrolling, not the browser */
+    background: var(--background);
+    color-scheme: light;
+    scroll-behavior: auto !important;
   }
 }
 

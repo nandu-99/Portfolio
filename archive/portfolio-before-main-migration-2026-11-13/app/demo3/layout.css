@@ -1,0 +1,155 @@
+/* Match the original About view: generous spacing, readable copy, and a clear title hierarchy. */
+.dock3-app .dock3-hero-name button {
+  font-family: var(--demo-display), Impact, sans-serif;
+  font-size: 17cqw;
+  font-weight: 800;
+  line-height: .95;
+  letter-spacing: -.035em;
+}
+.dock3-app .dock3-hero-note-builder { color: #f0e9cd; }
+.dock3-app .dock3-hero-note-cricket { color: #eef2e6; }
+.dock3-app .dock3-about-heading-block { padding-block: clamp(42px, 6svh, 65px) 45px; }
+@media (min-width: 768px) {
+  .dock3-companion { left: calc(var(--rail-width) - 24px); }
+  .dock3-companion-button { width: 64px; height: 64px; }
+}
+.dock3-main { min-height: 0; padding-top: clamp(42px, 6svh, 65px); }
+.dock3-content-view { min-height: calc(100dvh - 70px); }
+.dock3-page-heading { margin-bottom: 42px; }
+.dock3-page-heading > .dock3-eyebrow { margin-bottom: 17px; font-size: 12px; }
+.dock3-page-heading h1 { font-size: clamp(40px, 5.3vw, 72px); line-height: 1.1; letter-spacing: -.055em; }
+.dock3-page-heading > p:last-child { margin-top: 20px; font-size: 15px; line-height: 1.8; max-width: 57ch; }
+.dock3-project-layout { grid-template-columns: 200px minmax(0, 1fr); gap: 36px; }
+.dock3-project-selector button { padding: 21px 30px 21px 17px; }
+.dock3-project-selector button > strong { font-size: 17px; }
+.dock3-project-selector button > span { font-size: 11px; margin-bottom: 8px; }
+#dock3-project-panel article { display: grid; grid-template-columns: 1.1fr .9fr; grid-template-areas: "preview narrative" "summary narrative" "tags narrative"; gap: 20px 32px; align-items: start; }
+.dock3-project-preview { grid-area: preview; height: clamp(240px, 34svh, 340px); aspect-ratio: auto; padding: 24px 19px; }
+.dock3-project-summary { grid-area: summary; margin: 0; flex-direction: column; align-items: start; gap: 12px; }
+.dock3-project-summary h2 { font-size: 31px; }
+.dock3-project-links { gap: 20px; }
+.dock3-project-links > a { min-height: 32px; font-size: 13px; }
+.dock3-project-narrative { grid-area: narrative; display: flex; flex-direction: column; gap: 23px; }
+.dock3-project-narrative h3 { font-size: 14px; margin-bottom: 9px; }
+.dock3-project-narrative p { font-size: 14px; line-height: 1.8; }
+.dock3-project-result { padding-top: 15px; }
+.dock3-project-result p { font-size: 17px; line-height: 1.7; }
+.dock3-tags { grid-area: tags; margin-top: 0; }
+.dock3-tags > span { font-size: 11px; padding: 6px 11px; }
+.dock3-project-read { display: none; }
+.dock3-details-dialog { width: min(570px, calc(100% - 32px)); max-height: 85dvh; margin: auto; padding: 0; background: #eaf0e5; color: #202c32; border: 1px solid #b9cbbd; border-radius: 10px; }
+.dock3-details-dialog::backdrop { background: #1c3428b8; backdrop-filter: blur(4px); }
+.dock3-details-dialog > div { position: relative; padding: 35px 27px; }
+.dock3-details-dialog .dock3-eyebrow { margin-bottom: 13px; }
+.dock3-details-dialog h2 { font-size: 27px; letter-spacing: -.8px; line-height: 1.2; padding-right: 18px; }
+.dock3-details-dialog h3 { font-size: 13px; margin-block: 25px 8px; font-weight: 600; }
+.dock3-details-dialog p:not(.dock3-eyebrow) { font-size: 14px; line-height: 1.8; color: #53625e; }
+.dock3-details-close { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; background: none; border: 0; color: #202c32; display: grid; place-items: center; }
+.dock3-experience-layout { display: grid; grid-template-columns: 185px minmax(0, 1fr) 235px; gap: 32px; align-items: start; }
+.dock3-role-selector { display: flex; flex-direction: column; gap: 10px; }
+.dock3-role-selector > button { position: relative; text-align: left; border: 0; border-left: 2px solid #b9cbbd; padding: 21px 26px 21px 16px; background: transparent; color: #53625e; }
+.dock3-role-selector > button[aria-selected="true"] { background: #d8e2d6; color: #202c32; border-left-color: #397368; }
+.dock3-role-selector strong { font-size: 18px; font-weight: 550; display: block; }
+.dock3-role-selector span { font-size: 11px; margin-top: 8px; display: block; }
+.dock3-role-selector svg { position: absolute; top: calc(50% - 8px); right: 7px; }
+.dock3-role-panel { padding: 27px; background: #edf0e6; border: 1px solid #c9d5c8; border-radius: 5px; }
+.dock3-role-panel > .dock3-small-label { font-size: 12px; }
+.dock3-role-panel h2 { font-size: 30px; line-height: 1.2; margin-top: 13px; }
+.dock3-role-summary { font-size: 15px; line-height: 1.75; margin-top: 18px !important; }
+.dock3-role-panel ul { margin: 17px 0 0; padding-left: 17px; font-size: 14px; color: #53625e; line-height: 1.85; }
+.dock3-role-panel li + li { margin-top: 13px; }
+.dock3-toolkit { margin: 0; padding: 5px 0 5px 23px; border-top: 0; border-left: 1px solid #c3cfc4; }
+.dock3-toolkit > .dock3-eyebrow { font-size: 11px; margin-bottom: 13px; }
+.dock3-toolkit h2 { font-size: 30px; }
+.dock3-toolkit-groups { display: flex; flex-direction: column; gap: 26px; margin-top: 27px; }
+.dock3-toolkit-groups h3 { font-size: 14px; margin-bottom: 9px; }
+.dock3-toolkit-groups p { font-size: 14px; line-height: 1.85; }
+.dock3-experience-switch, .dock3-milestone-selector { display: none; }
+.dock3-education { padding: 21px 25px; gap: 20px; }
+.dock3-education .dock3-eyebrow { font-size: 10px; margin-bottom: 6px; }
+.dock3-education h2 { font-size: 25px; }
+.dock3-education > div > p:last-child { margin-top: 7px; font-size: 11px; }
+.dock3-gpa > strong { font-size: 33px; }
+.dock3-milestones { gap: 17px; margin-top: 18px; }
+.dock3-milestone { padding: 19px 21px; }
+.dock3-milestone > svg { width: 22px; height: 22px; margin-bottom: 9px; }
+.dock3-milestone > .dock3-small-label { font-size: 10px; }
+.dock3-milestone h2 { font-size: 25px; margin-top: 10px; }
+.dock3-milestone > p:last-child { margin-top: 14px; font-size: 14px; line-height: 1.8; }
+.dock3-contact .dock3-page-heading { margin-bottom: 33px; }
+.dock3-contact-links { margin-top: 36px; padding-top: 24px; }
+.dock3-contact-note { margin-top: 35px !important; font-size: 26px; }
+@media (min-width: 1200px) { .dock3-milestones { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 768px) and (max-width: 1100px) {
+  .dock3-container, .dock3-app .dock3-about-container { width: calc(100% - 74px); }
+  .dock3-experience-layout { grid-template-columns: 150px minmax(0, 1fr) 195px; gap: 22px; }
+  .dock3-role-panel { padding: 18px; }
+  .dock3-toolkit { padding-left: 18px; }
+  .dock3-project-layout { grid-template-columns: 140px minmax(0, 1fr); gap: 20px; }
+  #dock3-project-panel article { gap: 14px 21px; }
+}
+@media (min-width: 768px) and (max-height: 740px) {
+  .dock3-main { padding-top: 34px; }
+  .dock3-page-heading { margin-bottom: 30px; }
+  .dock3-page-heading h1 { font-size: 45px; }
+  .dock3-project-preview { height: 31svh; min-height: 220px; }
+}
+@media (min-aspect-ratio: 2/1) and (min-width: 768px) { .dock3-app .dock3-hero-name button { font-size: min(17cqw, 38vh); } }
+@media (max-width: 767px) {
+  .dock3-content-view { min-height: 0; }
+  .dock3-main { padding-top: 36px; }
+  .dock3-app .dock3-about-heading-block { padding-block: 36px 30px; }
+  .dock3-page-heading { margin-bottom: 22px; }
+  .dock3-page-heading h1 { font-size: clamp(36px, 8.5vw, 56px); }
+  .dock3-page-heading > p:last-child { font-size: 14px; max-width: 43ch; margin-top: 17px; }
+  .dock3-app .dock3-hero-name button { font-size: 16.3vw; line-height: .85; }
+  .dock3-project-layout { grid-template-columns: 1fr; gap: 19px; }
+  .dock3-project-selector button { padding: 11px 24px 11px 11px; }
+  .dock3-project-selector button > strong { font-size: 12px; }
+  #dock3-project-panel article { display: block; }
+  .dock3-project-preview { height: clamp(140px, 23svh, 190px); padding: 18px; }
+  .dock3-project-preview > span { width: 32px; height: 32px; }
+  .dock3-project-summary { margin-top: 18px; gap: 8px; }
+  .dock3-project-summary h2 { font-size: 23px; }
+  .dock3-project-links > a { min-height: 32px; }
+  .dock3-project-narrative { display: none; }
+  .dock3-tags { margin-top: 10px; gap: 6px; }
+  .dock3-tags > span { font-size: 9px; padding: 4px 8px; }
+  .dock3-project-read { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; margin-top: 8px; padding: 8px 0; background: none; border: 0; color: #345648; font-size: 12px !important; }
+  .dock3-experience-switch { display: flex; gap: 6px; margin-bottom: 18px; }
+  .dock3-experience-switch > button { border: 1px solid #becdc0; border-radius: 4px; background: transparent; color: #53625e; min-height: 38px; padding: 7px 15px; font-size: 12px; }
+  .dock3-experience-switch > button[aria-pressed="true"] { background: #345648; color: #f0f1e5; border-color: #345648; }
+  .dock3-experience-layout { display: block; }
+  .dock3-role-selector { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; margin-bottom: 15px; }
+  .dock3-role-selector > button { padding: 11px 7px; }
+  .dock3-role-selector strong { font-size: 12px; }
+  .dock3-role-selector span { font-size: 8px; }
+  .dock3-role-selector svg { display: none; }
+  .dock3-role-panel { padding: 18px; }
+  .dock3-role-panel h2 { font-size: 23px; }
+  .dock3-role-panel ul { font-size: 12px; line-height: 1.75; }
+  .dock3-experience-layout[data-mobile-view="experience"] .dock3-toolkit { display: none; }
+  .dock3-experience-layout[data-mobile-view="skills"] :is(.dock3-role-selector,.dock3-role-panel) { display: none; }
+  .dock3-toolkit { border: 0; padding: 12px 0 5px; }
+  .dock3-toolkit-groups { gap: 25px; }
+  .dock3-toolkit-groups p { font-size: 13px; }
+  .dock3-education { grid-template-columns: 1fr auto; padding: 17px; gap: 12px; }
+  .dock3-education > svg { display: none; }
+  .dock3-education h2 { font-size: 21px; }
+  .dock3-education > div > p:last-child { max-width: 27ch; font-size: 10px; line-height: 1.6; }
+  .dock3-gpa { grid-column: 2; grid-row: 1; align-items: end; align-self: center; }
+  .dock3-gpa > strong { font-size: 28px; }
+  .dock3-gpa small { font-size: 13px; }
+  .dock3-milestone-selector { display: flex; gap: 6px; margin-top: 17px; }
+  .dock3-milestone-selector button { flex: 1; padding: 8px 5px; min-height: 38px; border: 1px solid #bdcbbf; border-radius: 4px; color: #53625e; background: transparent; font-size: 10px; }
+  .dock3-milestone-selector button[aria-pressed="true"] { background: #345648; color: #f0f1e5; border-color: #345648; }
+  .dock3-milestones { display: block; margin-top: 12px; }
+  .dock3-milestone { padding: 21px; }
+  .dock3-milestone[data-selected="false"] { display: none; }
+  .dock3-milestone h2 { font-size: 25px; }
+  .dock3-milestone > p:last-child { font-size: 13px; }
+  .dock3-contact .dock3-page-heading { margin-bottom: 42px; }
+  .dock3-contact-links { margin-top: 27px; padding-top: 15px; gap: 7px; }
+  .dock3-contact-links > a { padding-block: 10px; }
+  .dock3-contact-note { margin-top: 24px !important; font-size: 24px; }
+}

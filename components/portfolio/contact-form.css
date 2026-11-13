@@ -1,0 +1,42 @@
+.dock3-contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 68px); align-items: start; }
+.dock3-contact-layout .dock3-email-link { font-size: clamp(17px, 1.8vw, 25px); overflow-wrap: anywhere; }
+.dock3-contact-layout .dock3-contact-links { grid-template-columns: 1fr; gap: 13px; margin-top: 26px; padding-top: 23px; }
+.dock3-contact-layout .dock3-contact-links > a { align-items: center; padding-block: 10px; }
+.dock3-contact-layout .dock3-contact-note { font-size: 24px; margin-top: 25px !important; }
+.dock3-message-card { padding: 27px; background: #edf0e6; border: 1px solid #c6d1c1; border-radius: 10px; }
+.dock3-message-card > h2 { font-size: 27px; font-weight: 550; letter-spacing: -.04em; line-height: 1.25; }
+.dock3-message-card > p { margin-top: 9px; font-size: 13px; line-height: 1.7; color: #53625e; }
+.dock3-message-card form { display: grid; gap: 19px; margin-top: 25px; }
+.dock3-message-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.dock3-message-fields > div { min-width: 0; }
+.dock3-message-card label { display: block; font-size: 12px; font-weight: 550; margin-bottom: 8px; color: #293c30; }
+.dock3-message-card input, .dock3-message-card textarea { display: block; width: 100%; padding: 12px 13px; border: 1px solid #b8c6b6; border-radius: 6px; background: #f7f8ef; color: #202c32; font: inherit; font-size: 13px; line-height: 1.6; transition: border-color .2s ease; }
+.dock3-message-card textarea { resize: vertical; min-height: 130px; max-height: 350px; }
+.dock3-message-card input::placeholder, .dock3-message-card textarea::placeholder { color: #687568; opacity: 1; }
+.dock3-message-card input:focus-visible, .dock3-message-card textarea:focus-visible, .dock3-message-card button:focus-visible { outline: 2px solid #345d49; outline-offset: 3px; }
+.dock3-message-card input:disabled, .dock3-message-card textarea:disabled { opacity: .65; }
+.dock3-message-submit { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.dock3-message-card button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; padding: 12px 19px; min-height: 45px; border-radius: 6px; border: 1px solid #345d49; color: #f5f7ef; background: #345d49; font: inherit; font-size: 13px; cursor: pointer; transition: background .2s ease; }
+.dock3-message-card button:hover { background: #274835; }
+.dock3-message-card button:disabled { opacity: .65; cursor: wait; }
+.dock3-message-submit > p { font-size: 12px; color: #53625e; }
+.dock3-message-error { color: #8d302a; font-size: 12px; line-height: 1.8; }
+.dock3-message-error a { text-decoration: underline; text-underline-offset: 3px; }
+.dock3-message-success { display: flex; flex-direction: column; align-items: start; gap: 16px; padding-block: 38px 12px; min-height: 325px; color: #345d49; }
+.dock3-message-success h3 { font-size: 24px; letter-spacing: -.03em; }
+.dock3-message-success p { font-size: 14px; line-height: 1.8; color: #53625e; max-width: 35ch; }
+.dock3-message-success button { margin-top: 12px; }
+@media (max-width: 900px) and (min-width: 768px) { .dock3-contact-layout { grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); gap: 24px; } .dock3-message-card { padding: 21px; } .dock3-message-fields { grid-template-columns: 1fr; } }
+@media (max-width: 767px) {
+  .dock3-contact-layout { grid-template-columns: 1fr; gap: 25px; }
+  .dock3-contact-layout .dock3-email-link { font-size: clamp(16px, 4.1vw, 22px); }
+  .dock3-contact-layout .dock3-contact-links { gap: 9px; margin-top: 18px; padding-top: 16px; }
+  .dock3-contact-layout .dock3-contact-links > a { padding: 13px; }
+  .dock3-contact-layout .dock3-contact-note { display: none; }
+  .dock3-message-card { padding: 22px 18px; }
+  .dock3-message-card > h2 { font-size: 25px; }
+  .dock3-message-card form { gap: 17px; margin-top: 21px; }
+  .dock3-message-card input, .dock3-message-card textarea { font-size: 16px; }
+  .dock3-message-fields { grid-template-columns: 1fr; gap: 17px; }
+}
+@media (prefers-reduced-motion: reduce) { .dock3-message-card input, .dock3-message-card textarea, .dock3-message-card button { transition: none; } }
